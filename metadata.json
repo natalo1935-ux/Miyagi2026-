@@ -1,0 +1,6 @@
+{
+  "name": "EqWatch Japan — リアルタイム緊急地震速報・強震モニタ",
+  "description": "Real-time Japan Earthquake Early Warning (EEW), NIED Kyoshin Monitor, P/S-wave propagation map, and 47-prefecture seismic intensity monitor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
